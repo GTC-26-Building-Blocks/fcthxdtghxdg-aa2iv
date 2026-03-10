@@ -1,0 +1,14 @@
+mcp_servers:
+  finance:
+    args:
+    - investor-agent
+    command: uvx
+    transport: stdio
+model:
+  api_key: $OPENROUTER_API_KEY
+  name: anthropic/claude-sonnet-4.6
+  temperature: 0.5
+  url: https://openrouter.ai/api/v1
+system_prompt: You are a helpful assistant
+tool_prompt_hints:
+  finance: My watch list includes NVDA, PLTR, MSFT, GOOGL, and AMZN.
